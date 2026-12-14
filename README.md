@@ -25,6 +25,8 @@ OpenPak's Wii U SSSL Server.
 
 ## Run
 
+Use Node.js 20.19 or newer. After `npm ci`, ESLint 9 reads `eslint.config.cjs`, which retains the rules from `.eslintrc.json`.
+
 ```sh
 npm i
 node patch      # reads SSSL_* environment variables; or: node patch -i
